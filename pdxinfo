@@ -1,0 +1,9 @@
+name=Precision Dial
+author=bada
+description=A crank-precision safe-cracking arcade puzzle game for Playdate.
+bundleID=com.badagames.precisiondial
+version=0.1.0
+buildNumber=1
+imagePath=
+launchSoundPath=
+contentWarning=
