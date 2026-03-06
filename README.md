@@ -1,5 +1,8 @@
 # 정밀 다이얼 (Precision Dial)
 
+![image](images/playdate-20260306-145932.png)
+![image](images/playdate-20260306-145948.png)
+
 Playdate용 크랭크 조작 금고 해제 아케이드/퍼즐 게임 프로토타입.
 **한글 비트맵 폰트 파이프라인 테스트**를 겸한 프로젝트입니다.
 
